@@ -73,8 +73,6 @@ Or drop the folder into `applications_user/droid_beacon` in a full
 firmware source checkout (Momentum/Unleashed/official) and build with
 `./fbt fap_droid_beacon`.
 
-You'll need a 10x10px 1-bit `.png` at `images/droid_beacon_10px.png`
-for the app icon — any placeholder works for testing.
 
 ## How it works
 
