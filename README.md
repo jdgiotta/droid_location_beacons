@@ -1,4 +1,4 @@
-# Droid Beacon — Flipper Zero FAP skeleton
+# Droid Beacon — Flipper Zero App
 
 A Flipper Zero app for broadcasting Star Wars: Galaxy's Edge location
 beacons (Droid Depot, Resistance, First Order, Oga's, Dok-Ondar's,
