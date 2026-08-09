@@ -1,6 +1,8 @@
 #include "../droid_beacon_i.h"
 #include "../droid_beacon_ble.h"
 
+#include <stdio.h>
+
 typedef enum {
     DroidBeaconAdvertisingEventToggle,
 } DroidBeaconAdvertisingEvent;
@@ -13,17 +15,17 @@ static void droid_beacon_scene_advertising_update_widget(DroidBeaconApp* app) {
 
     widget_reset(app->widget);
 
-    FuriString* text = furi_string_alloc();
-    furi_string_printf(
+    char text[96];
+    snprintf(
         text,
+        sizeof(text),
         "%s\n\n%s\n\n%d bytes",
         entry->name,
         app->advertising_active ? "Status: BROADCASTING" : "Status: stopped",
         (int)entry->adv_data_len);
 
     widget_add_text_box_element(
-        app->widget, 0, 0, 128, 48, AlignCenter, AlignCenter, furi_string_get_cstr(text), false);
-    furi_string_free(text);
+        app->widget, 0, 0, 128, 48, AlignCenter, AlignCenter, text, false);
 
     widget_add_button_element(
         app->widget,
