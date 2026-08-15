@@ -8,7 +8,7 @@ near that physical marker.
 ## Status
 
 Working menu + BLE advertiser, now loaded with real location beacon
-payloads sourced from the public "Galaxy's Edge Research" spreadsheet
+payloads sourced from the [public "Galaxy's Edge Research" spreadsheet](https://docs.google.com/spreadsheets/d/13P_GE6tNYpGvoVUTEQvA3SQzMqpZ-SoiWaTNoJoTV9Q/edit?usp=sharing)
 (manufacturer ID `0x0183` + the documented 6-byte payload for each
 location). One row from that sheet — `0x0A040402A601` — was
 intentionally left out, since the sheet itself notes it has never
